@@ -1,12 +1,34 @@
 {
   "articles": [
     {
+      "slug": "local-first-llm-memory-mcp",
+      "title": "Local-First Memory for LLMs over MCP: What Building CoViber Taught Me About Agent Context",
+      "excerpt": "Cloud memory tools upload your life to a vendor. Local-first memory for LLMs over MCP keeps it on your machine — a pluggable loader, a work graph, inference-free triage, and clean stdio tools. The playbook from building CoViber.",
+      "date": "2026-12-13",
+      "category": "AI/ML",
+      "tags": [
+        "Local-First",
+        "MCP",
+        "Agents",
+        "LLM",
+        "Architecture"
+      ],
+      "readTime": "8 min read",
+      "featured": true
+    },
+    {
       "slug": "agent-memory-hybrid-store-2026",
       "title": "Agent Memory in 2026: Hybrid Vector + Relational Stores",
       "excerpt": "A practical architecture for agent memory: vector search for recall and relational storage for truth. Includes code for write paths, retrieval, and compression.",
       "date": "2026-02-09",
       "category": "AI/ML",
-      "tags": ["Agents", "Memory", "Vector Search", "PostgreSQL", "RAG"],
+      "tags": [
+        "Agents",
+        "Memory",
+        "Vector Search",
+        "PostgreSQL",
+        "RAG"
+      ],
       "readTime": "15 min read",
       "featured": true
     },
@@ -16,7 +38,13 @@
       "excerpt": "Chunking is the hidden lever of RAG quality. This guide compares semantic, recursive, and structure-aware chunking with evaluation code.",
       "date": "2026-02-09",
       "category": "AI/ML",
-      "tags": ["RAG", "Chunking", "Retrieval", "Evaluation", "LLM"],
+      "tags": [
+        "RAG",
+        "Chunking",
+        "Retrieval",
+        "Evaluation",
+        "LLM"
+      ],
       "readTime": "12 min read",
       "featured": true
     },
@@ -26,7 +54,13 @@
       "excerpt": "How to build a judge-model harness that correlates with human evals. Rubrics, calibration, and cost controls with code examples.",
       "date": "2026-02-09",
       "category": "AI/ML",
-      "tags": ["Evaluation", "LLM", "Judge Models", "Rubrics", "QA"],
+      "tags": [
+        "Evaluation",
+        "LLM",
+        "Judge Models",
+        "Rubrics",
+        "QA"
+      ],
       "readTime": "13 min read",
       "featured": true
     },
@@ -36,7 +70,13 @@
       "excerpt": "A practical guide to latency budgets, SLOs, and performance engineering. How to find the hot path, tame tail latency, and keep user-facing systems fast at scale.",
       "date": "2026-02-08",
       "category": "Technical",
-      "tags": ["Performance", "Latency", "SLO", "Distributed Systems", "Optimization"],
+      "tags": [
+        "Performance",
+        "Latency",
+        "SLO",
+        "Distributed Systems",
+        "Optimization"
+      ],
       "readTime": "12 min read",
       "featured": true
     },
@@ -46,7 +86,13 @@
       "excerpt": "A production-grade evaluation framework for retrieval-augmented generation. Precision/recall at K, groundedness, citation quality, and human-in-the-loop review.",
       "date": "2026-02-08",
       "category": "AI/ML",
-      "tags": ["RAG", "Evaluation", "LLM", "Retrieval", "Metrics"],
+      "tags": [
+        "RAG",
+        "Evaluation",
+        "LLM",
+        "Retrieval",
+        "Metrics"
+      ],
       "readTime": "11 min read",
       "featured": true
     },
@@ -56,7 +102,13 @@
       "excerpt": "A reference architecture for tool routing: policy checks, schema validation, retries, and audit logging. Includes production-grade TypeScript examples.",
       "date": "2026-02-08",
       "category": "AI/ML",
-      "tags": ["LLM", "Tools", "Architecture", "TypeScript", "Safety"],
+      "tags": [
+        "LLM",
+        "Tools",
+        "Architecture",
+        "TypeScript",
+        "Safety"
+      ],
       "readTime": "14 min read",
       "featured": true
     },
@@ -66,7 +118,13 @@
       "excerpt": "How to keep inference spend predictable using caching, model routing, and budget guards. Includes real-world heuristics and code snippets.",
       "date": "2026-02-07",
       "category": "AI/ML",
-      "tags": ["LLM", "Cost", "Caching", "Routing", "FinOps"],
+      "tags": [
+        "LLM",
+        "Cost",
+        "Caching",
+        "Routing",
+        "FinOps"
+      ],
       "readTime": "13 min read",
       "featured": true
     },
@@ -76,7 +134,12 @@
       "excerpt": "A pragmatic incident response workflow for high-traffic systems: severity triage, comms, rollback strategy, and postmortems that drive real change.",
       "date": "2026-02-07",
       "category": "Technical",
-      "tags": ["Incident Response", "Reliability", "On-Call", "SRE"],
+      "tags": [
+        "Incident Response",
+        "Reliability",
+        "On-Call",
+        "SRE"
+      ],
       "readTime": "9 min read",
       "featured": false
     },
@@ -86,7 +149,13 @@
       "excerpt": "Threat model and mitigation checklist for prompt injection attacks. Guardrails, structured outputs, tool permissions, and red-team testing patterns.",
       "date": "2026-02-07",
       "category": "Security",
-      "tags": ["LLM", "Security", "Prompt Injection", "RAG", "Defense"],
+      "tags": [
+        "LLM",
+        "Security",
+        "Prompt Injection",
+        "RAG",
+        "Defense"
+      ],
       "readTime": "10 min read",
       "featured": true
     },
@@ -96,7 +165,12 @@
       "excerpt": "Lessons from leading small, high-leverage teams. Decision velocity, ownership models, and how to keep quality high while shipping faster.",
       "date": "2026-02-06",
       "category": "Personal",
-      "tags": ["Leadership", "Teams", "Execution", "Culture"],
+      "tags": [
+        "Leadership",
+        "Teams",
+        "Execution",
+        "Culture"
+      ],
       "readTime": "8 min read",
       "featured": false
     },
@@ -106,7 +180,13 @@
       "excerpt": "A comprehensive guide to modern developer productivity: terminal workflows, AI coding assistants, automation scripts, and techniques that actually move the needle.",
       "date": "2025-01-20",
       "category": "Technical",
-      "tags": ["Productivity", "Developer Tools", "AI", "Workflow", "Automation"],
+      "tags": [
+        "Productivity",
+        "Developer Tools",
+        "AI",
+        "Workflow",
+        "Automation"
+      ],
       "readTime": "14 min read",
       "featured": true
     },
@@ -116,7 +196,13 @@
       "excerpt": "Production-tested patterns for building AI agents: ReAct, Supervisor, and Reflection patterns with LangGraph. Error handling, cost control, and real-world examples.",
       "date": "2025-01-19",
       "category": "AI/ML",
-      "tags": ["AI Agents", "LangGraph", "LLM", "Automation", "Architecture"],
+      "tags": [
+        "AI Agents",
+        "LangGraph",
+        "LLM",
+        "Automation",
+        "Architecture"
+      ],
       "readTime": "16 min read",
       "featured": true
     },
@@ -126,7 +212,13 @@
       "excerpt": "Build a 5-node Raspberry Pi cluster with DNS filtering, media server, monitoring, IoT hub, and sensors. Docker deployments, Cloudflare tunnels, and backup strategies.",
       "date": "2025-01-18",
       "category": "Projects",
-      "tags": ["Homelab", "Raspberry Pi", "Docker", "DevOps", "Self-Hosting"],
+      "tags": [
+        "Homelab",
+        "Raspberry Pi",
+        "Docker",
+        "DevOps",
+        "Self-Hosting"
+      ],
       "readTime": "25 min read",
       "featured": true
     },
@@ -136,7 +228,13 @@
       "excerpt": "Build a GitHub Actions workflow that automatically posts to Twitter when you publish new blog articles. OAuth setup, article detection, and tweet formatting.",
       "date": "2025-01-17",
       "category": "Technical",
-      "tags": ["GitHub Actions", "Twitter", "Automation", "DevOps", "CI/CD"],
+      "tags": [
+        "GitHub Actions",
+        "Twitter",
+        "Automation",
+        "DevOps",
+        "CI/CD"
+      ],
       "readTime": "12 min read",
       "featured": true
     },
@@ -146,7 +244,13 @@
       "excerpt": "Complete walkthrough of building a modern portfolio website with Vue 3 Composition API, Vite, Tailwind CSS, dark mode, GitHub integration, and PDF resume generation.",
       "date": "2025-01-16",
       "category": "Technical",
-      "tags": ["Vue.js", "Vite", "Tailwind CSS", "Portfolio", "Frontend"],
+      "tags": [
+        "Vue.js",
+        "Vite",
+        "Tailwind CSS",
+        "Portfolio",
+        "Frontend"
+      ],
       "readTime": "15 min read",
       "featured": true
     },
@@ -156,7 +260,12 @@
       "excerpt": "The three pillars of observability explained with practical examples. Metrics, logs, traces, alerting that doesn't suck, and cost-effective strategies.",
       "date": "2025-01-15",
       "category": "Technical",
-      "tags": ["Observability", "DevOps", "Monitoring", "SRE"],
+      "tags": [
+        "Observability",
+        "DevOps",
+        "Monitoring",
+        "SRE"
+      ],
       "readTime": "11 min read",
       "featured": true
     },
@@ -166,7 +275,13 @@
       "excerpt": "Open-source CircuitPython code for embedded model railroad control. Hardware abstraction, PWM motor control, serial protocols, and the Raspberry Pi bridge.",
       "date": "2025-01-09",
       "category": "Projects",
-      "tags": ["CircuitPython", "Embedded", "IoT", "Hardware", "Open Source"],
+      "tags": [
+        "CircuitPython",
+        "Embedded",
+        "IoT",
+        "Hardware",
+        "Open Source"
+      ],
       "readTime": "14 min read",
       "featured": true
     },
@@ -176,7 +291,13 @@
       "excerpt": "Complete setup guide for a fleet of Raspberry Pis: DNS security, IoT control, media server, monitoring, and sensor nodes with Docker deployments.",
       "date": "2025-01-08",
       "category": "Projects",
-      "tags": ["Raspberry Pi", "Homelab", "IoT", "Docker", "Linux"],
+      "tags": [
+        "Raspberry Pi",
+        "Homelab",
+        "IoT",
+        "Docker",
+        "Linux"
+      ],
       "readTime": "16 min read",
       "featured": true
     },
@@ -186,7 +307,13 @@
       "excerpt": "Complete deployment pipeline for personal projects: GitHub Actions, Docker multi-arch builds, Watchtower, Cloudflare Tunnels, and monitoring.",
       "date": "2025-01-07",
       "category": "Technical",
-      "tags": ["DevOps", "Docker", "CI/CD", "Raspberry Pi", "Deployment"],
+      "tags": [
+        "DevOps",
+        "Docker",
+        "CI/CD",
+        "Raspberry Pi",
+        "Deployment"
+      ],
       "readTime": "18 min read",
       "featured": true
     },
@@ -196,7 +323,13 @@
       "excerpt": "Transitioning from Web2 to Web3 - mental model shifts, tooling differences, smart contract patterns, and practical dApp development with Foundry and Wagmi.",
       "date": "2025-01-05",
       "category": "Crypto",
-      "tags": ["Web3", "Blockchain", "Ethereum", "Solidity", "dApps"],
+      "tags": [
+        "Web3",
+        "Blockchain",
+        "Ethereum",
+        "Solidity",
+        "dApps"
+      ],
       "readTime": "16 min read",
       "featured": true
     },
@@ -206,7 +339,13 @@
       "excerpt": "Dissecting real DeFi exploits - reentrancy, flash loans, oracle manipulation, access control. Defensive patterns and security audit checklists.",
       "date": "2025-01-04",
       "category": "Security",
-      "tags": ["Smart Contracts", "Security", "Solidity", "Auditing", "DeFi"],
+      "tags": [
+        "Smart Contracts",
+        "Security",
+        "Solidity",
+        "Auditing",
+        "DeFi"
+      ],
       "readTime": "18 min read",
       "featured": true
     },
@@ -216,7 +355,13 @@
       "excerpt": "Engineering deep dive into DeFi primitives - constant product AMMs, lending pool mechanics, yield vaults, and ERC-4626 tokenized vaults.",
       "date": "2025-01-03",
       "category": "Crypto",
-      "tags": ["DeFi", "AMM", "Lending", "Yield", "Solidity"],
+      "tags": [
+        "DeFi",
+        "AMM",
+        "Lending",
+        "Yield",
+        "Solidity"
+      ],
       "readTime": "22 min read",
       "featured": true
     },
@@ -226,7 +371,12 @@
       "excerpt": "Building APIs that developers love. Consistency, versioning, HTTP semantics, pagination, security, and documentation best practices from real-world experience.",
       "date": "2025-01-14",
       "category": "Technical",
-      "tags": ["API", "REST", "Architecture", "Backend"],
+      "tags": [
+        "API",
+        "REST",
+        "Architecture",
+        "Backend"
+      ],
       "readTime": "12 min read",
       "featured": true
     },
@@ -236,7 +386,12 @@
       "excerpt": "Production-tested patterns for Vue 3 Composition API including composables, provide/inject, state machines, and performance optimization techniques.",
       "date": "2025-01-13",
       "category": "Technical",
-      "tags": ["Vue.js", "TypeScript", "Frontend", "Architecture"],
+      "tags": [
+        "Vue.js",
+        "TypeScript",
+        "Frontend",
+        "Architecture"
+      ],
       "readTime": "10 min read",
       "featured": true
     },
@@ -246,7 +401,12 @@
       "excerpt": "Deep dive into building production-quality CLI applications in Rust with clap, parallel file walking, cross-compilation, and asciinema terminal recordings.",
       "date": "2025-01-12",
       "category": "Technical",
-      "tags": ["Rust", "CLI", "Performance", "Developer Tools"],
+      "tags": [
+        "Rust",
+        "CLI",
+        "Performance",
+        "Developer Tools"
+      ],
       "readTime": "16 min read",
       "featured": true
     },
@@ -256,7 +416,13 @@
       "excerpt": "How I built an AI-powered DNS filtering system with sub-millisecond latency, ML-based DGA detection, and 15MB memory footprint using Rust and FAISS.",
       "date": "2025-01-11",
       "category": "Projects",
-      "tags": ["Rust", "DNS", "Security", "AI/ML", "Performance"],
+      "tags": [
+        "Rust",
+        "DNS",
+        "Security",
+        "AI/ML",
+        "Performance"
+      ],
       "readTime": "15 min read",
       "featured": true
     },
@@ -266,7 +432,13 @@
       "excerpt": "Building a web app that lets anyone control a real model railroad via Raspberry Pi, with game modes, leaderboards, and sub-100ms latency.",
       "date": "2025-01-10",
       "category": "Projects",
-      "tags": ["Next.js", "IoT", "Raspberry Pi", "Real-time", "TypeScript"],
+      "tags": [
+        "Next.js",
+        "IoT",
+        "Raspberry Pi",
+        "Real-time",
+        "TypeScript"
+      ],
       "readTime": "12 min read",
       "featured": true
     },
@@ -276,7 +448,12 @@
       "excerpt": "The gap between an impressive LLM demo and a reliable production system is massive. Patterns for routing, structured output, context management, and cost control.",
       "date": "2025-01-09",
       "category": "AI/ML",
-      "tags": ["LLM", "Production", "RAG", "Architecture"],
+      "tags": [
+        "LLM",
+        "Production",
+        "RAG",
+        "Architecture"
+      ],
       "readTime": "14 min read",
       "featured": true
     },
@@ -286,7 +463,13 @@
       "excerpt": "Multimodal product similarity search using CLIP embeddings, FAISS indexing, and FastAPI. Sub-100ms queries across 30k+ products.",
       "date": "2025-01-08",
       "category": "AI/ML",
-      "tags": ["Vector Search", "FAISS", "CLIP", "E-Commerce", "Python"],
+      "tags": [
+        "Vector Search",
+        "FAISS",
+        "CLIP",
+        "E-Commerce",
+        "Python"
+      ],
       "readTime": "13 min read",
       "featured": true
     },
@@ -296,7 +479,12 @@
       "excerpt": "Key insights from years of building and scaling AI/ML systems at enterprise scale, including architecture patterns, performance optimization, and operational best practices.",
       "date": "2025-01-07",
       "category": "AI/ML",
-      "tags": ["AI", "Infrastructure", "MLOps", "Enterprise"],
+      "tags": [
+        "AI",
+        "Infrastructure",
+        "MLOps",
+        "Enterprise"
+      ],
       "readTime": "8 min read",
       "featured": true
     },
@@ -306,7 +494,12 @@
       "excerpt": "After a decade of building distributed systems serving millions of requests, here are the battle-tested patterns for handling failures, consensus, and partial failures.",
       "date": "2025-01-05",
       "category": "Technical",
-      "tags": ["Distributed Systems", "Architecture", "Resilience", "Scale"],
+      "tags": [
+        "Distributed Systems",
+        "Architecture",
+        "Resilience",
+        "Scale"
+      ],
       "readTime": "11 min read",
       "featured": true
     },
@@ -316,7 +509,12 @@
       "excerpt": "Exploring how Rust's memory safety guarantees and zero-cost abstractions make it ideal for building high-performance systems, from network services to embedded applications.",
       "date": "2025-01-02",
       "category": "Technical",
-      "tags": ["Rust", "Systems", "Performance", "Memory Safety"],
+      "tags": [
+        "Rust",
+        "Systems",
+        "Performance",
+        "Memory Safety"
+      ],
       "readTime": "6 min read",
       "featured": true
     },
@@ -326,7 +524,12 @@
       "excerpt": "Deep dive into vector database architecture, indexing strategies, and performance optimization techniques for handling billions of embeddings.",
       "date": "2024-12-28",
       "category": "AI/ML",
-      "tags": ["Vector Search", "FAISS", "Embeddings", "Scale"],
+      "tags": [
+        "Vector Search",
+        "FAISS",
+        "Embeddings",
+        "Scale"
+      ],
       "readTime": "10 min read",
       "featured": false
     },
@@ -336,7 +539,12 @@
       "excerpt": "Practical guide to building reliable multi-agent systems using LangGraph, including state management, error handling, and coordination patterns.",
       "date": "2024-12-23",
       "category": "AI/ML",
-      "tags": ["LangGraph", "Agents", "LLM", "Architecture"],
+      "tags": [
+        "LangGraph",
+        "Agents",
+        "LLM",
+        "Architecture"
+      ],
       "readTime": "12 min read",
       "featured": true
     },
@@ -346,7 +554,12 @@
       "excerpt": "Hard-won lessons from running Kubernetes at scale, covering networking, storage, security, and the operational challenges that only surface in production.",
       "date": "2024-12-16",
       "category": "Technical",
-      "tags": ["Kubernetes", "DevOps", "Cloud", "Infrastructure"],
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Cloud",
+        "Infrastructure"
+      ],
       "readTime": "9 min read",
       "featured": false
     },
@@ -356,7 +569,12 @@
       "excerpt": "Comprehensive overview of security considerations when deploying AI systems, from model security to data privacy and compliance requirements.",
       "date": "2024-12-08",
       "category": "Security",
-      "tags": ["AI Security", "Enterprise", "Compliance", "Privacy"],
+      "tags": [
+        "AI Security",
+        "Enterprise",
+        "Compliance",
+        "Privacy"
+      ],
       "readTime": "11 min read",
       "featured": false
     },
@@ -366,7 +584,12 @@
       "excerpt": "Practical patterns for maintaining large TypeScript codebases, from strict configuration to discriminated unions and runtime validation with Zod.",
       "date": "2024-12-03",
       "category": "Technical",
-      "tags": ["TypeScript", "Architecture", "Best Practices", "Frontend"],
+      "tags": [
+        "TypeScript",
+        "Architecture",
+        "Best Practices",
+        "Frontend"
+      ],
       "readTime": "8 min read",
       "featured": false
     },
@@ -376,7 +599,12 @@
       "excerpt": "Advanced PostgreSQL optimization techniques including covering indexes, connection pooling, cursor pagination, and query analysis strategies.",
       "date": "2024-11-28",
       "category": "Technical",
-      "tags": ["Database", "PostgreSQL", "Performance", "Optimization"],
+      "tags": [
+        "Database",
+        "PostgreSQL",
+        "Performance",
+        "Optimization"
+      ],
       "readTime": "10 min read",
       "featured": false
     },
@@ -386,7 +614,12 @@
       "excerpt": "Lessons from 14+ years in software engineering on what separates engineers who grow continuously from those who plateau.",
       "date": "2024-11-23",
       "category": "Career",
-      "tags": ["Career", "Engineering", "Leadership", "Growth"],
+      "tags": [
+        "Career",
+        "Engineering",
+        "Leadership",
+        "Growth"
+      ],
       "readTime": "7 min read",
       "featured": true
     }
