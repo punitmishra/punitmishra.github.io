@@ -30,10 +30,8 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Clean install dependencies
-        run: |
-          rm -rf node_modules package-lock.json
-          npm install
+      - name: Install dependencies (reproducible from lockfile)
+        run: npm ci
 
       - name: Refresh project snapshot (non-fatal; falls back to committed cache)
         env:
