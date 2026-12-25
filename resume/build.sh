@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 # Build resume PDFs from the shared resume-content.tex via Tectonic.
-# Produces a 1-page (concise) and a multi-page (detailed) version PER LOCATION:
-#   Bay Area  -> ../public/resume.pdf            + resume-2page.pdf
-#   New York  -> ../public/resume-newyork.pdf    + resume-2page-newyork.pdf
+# The résumé ships as two content-grounded formats, both from resume-content.tex:
+#   1-page (concise)  -> ../public/resume.pdf
+#   2-page (detailed) -> ../public/resume-2page.pdf
+# Plus two standalone framings: resume-academic.pdf and resume-business.pdf.
 #
 # Tokens substituted at build time (kept out of committed source):
-#   CONTACT_EMAIL  <- $RESUME_EMAIL   (default punit.mishra09@gmail.com)
-#   RESUMELOCATION <- per-location loop below
+#   CONTACT_EMAIL  <- $RESUME_EMAIL      (default punit.mishra09@gmail.com)
+#   RESUMELOCATION <- $RESUME_LOCATION   (default "Bay Area, CA")
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -14,11 +15,10 @@ EMAIL="${RESUME_EMAIL:-punit.mishra09@gmail.com}"
 PUBLIC="${PUBLIC_DIR:-../public}"
 mkdir -p "$PUBLIC"
 
-# "Location|filename-suffix" — add rows here for more location-tailored versions.
-LOCATIONS=(
-  "Bay Area, CA|"
-  "New York, NY|-newyork"
-)
+# Single location in the header. The résumé ships as two content-grounded
+# formats — 1-page and 2-page — both built from resume-content.tex. No
+# per-location variants.
+LOCATION="${RESUME_LOCATION:-Bay Area, CA}"
 
 build_one() {
   local driver="$1" out="$2" location="$3"
@@ -45,11 +45,9 @@ build_standalone() {
   rm -rf "$tmp"
 }
 
-for row in "${LOCATIONS[@]}"; do
-  loc="${row%%|*}"; sfx="${row##*|}"
-  build_one resume.tex       "resume${sfx}.pdf"        "$loc"
-  build_one resume-2page.tex "resume-2page${sfx}.pdf"  "$loc"
-done
+# The two formats, both grounded in resume-content.tex.
+build_one resume.tex       "resume.pdf"       "$LOCATION"
+build_one resume-2page.tex "resume-2page.pdf" "$LOCATION"
 
 # Alternate framings (Bay Area only) — academic/CV and business-impact.
 build_standalone resume-academic.tex "resume-academic.pdf" "Bay Area, CA"

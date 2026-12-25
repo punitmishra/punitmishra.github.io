@@ -28,21 +28,23 @@ function formatDate(dateStr) {
 /**
  * Download resume as PDF
  */
-export async function downloadResumePDF() {
-  // Serve the high-quality, LaTeX-built PDF (public/resume.pdf) instead of
-  // generating one client-side. Source: resume/resume.tex (built via resume/build.sh).
+export async function downloadResumePDF(file = 'resume.pdf', downloadName = 'Punit_Mishra_Resume.pdf') {
+  // Serve the high-quality, LaTeX-built PDFs — resume.pdf (1-page) and
+  // resume-2page.pdf (2-page) — instead of generating one client-side. Both are
+  // built from resume/resume-content.tex via resume/build.sh.
+  const url = `${import.meta.env.BASE_URL || '/'}${file}`;
   try {
-    trackDownload('resume', 'resume.pdf');
+    trackDownload('resume', file);
     const a = document.createElement('a');
-    a.href = `${import.meta.env.BASE_URL || '/'}resume.pdf`;
-    a.download = 'Punit_Mishra_Resume.pdf';
+    a.href = url;
+    a.download = downloadName;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
   } catch (error) {
     console.error('Error downloading resume:', error);
     // Fallback: open in a new tab so the user can still save it
-    window.open(`${import.meta.env.BASE_URL || '/'}resume.pdf`, '_blank');
+    window.open(url, '_blank');
   }
 }
 

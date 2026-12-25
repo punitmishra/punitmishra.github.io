@@ -7,7 +7,7 @@ import { downloadResumePDF } from '@/utils/resumeGenerator';
 const resume = ref(null);
 const loading = ref(true);
 const error = ref(null);
-const isDownloading = ref(false);
+const downloading = ref(null); // filename currently downloading, or null
 
 onMounted(async () => {
   try {
@@ -21,14 +21,14 @@ onMounted(async () => {
   }
 });
 
-async function downloadPDF() {
-  isDownloading.value = true;
+async function downloadPDF(file, name) {
+  downloading.value = file;
   try {
-    await downloadResumePDF();
+    await downloadResumePDF(file, name);
   } catch (err) {
     console.error('Download error:', err);
   } finally {
-    isDownloading.value = false;
+    downloading.value = null;
   }
 }
 </script>
@@ -80,27 +80,50 @@ async function downloadPDF() {
               Professional experience and qualifications
             </p>
           </div>
-          <button
-            :disabled="isDownloading"
-            class="inline-flex items-center gap-2 px-5 py-2.5 bg-ink text-paper rounded-md text-sm font-mono font-medium hover:opacity-90 transition-opacity disabled:opacity-50 disabled:cursor-not-allowed"
-            @click="downloadPDF"
-          >
-            <svg
-              class="w-4 h-4"
-              :class="isDownloading && 'animate-pulse'"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
+          <div class="flex items-center gap-2">
+            <button
+              :disabled="!!downloading"
+              class="inline-flex items-center gap-2 px-4 py-2.5 bg-ink text-paper rounded-md text-sm font-mono font-medium hover:opacity-90 transition-opacity disabled:opacity-50 disabled:cursor-not-allowed"
+              @click="downloadPDF('resume.pdf', 'Punit_Mishra_Resume.pdf')"
             >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
-              />
-            </svg>
-            {{ isDownloading ? 'Generating...' : 'Download PDF' }}
-          </button>
+              <svg
+                class="w-4 h-4"
+                :class="downloading === 'resume.pdf' && 'animate-pulse'"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                />
+              </svg>
+              {{ downloading === 'resume.pdf' ? 'Downloading…' : '1-page PDF' }}
+            </button>
+            <button
+              :disabled="!!downloading"
+              class="inline-flex items-center gap-2 px-4 py-2.5 border border-hairline text-ink rounded-md text-sm font-mono font-medium hover:border-faint hover:bg-chip transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              @click="downloadPDF('resume-2page.pdf', 'Punit_Mishra_Resume_2page.pdf')"
+            >
+              <svg
+                class="w-4 h-4"
+                :class="downloading === 'resume-2page.pdf' && 'animate-pulse'"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                />
+              </svg>
+              {{ downloading === 'resume-2page.pdf' ? 'Downloading…' : '2-page PDF' }}
+            </button>
+          </div>
         </div>
       </div>
     </section>

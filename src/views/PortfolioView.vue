@@ -158,6 +158,12 @@ onMounted(() => {
           >
             photos
           </router-link>
+          <router-link
+            to="/resume"
+            class="hidden sm:inline hover:text-ink transition-colors"
+          >
+            résumé
+          </router-link>
           <button
             class="hidden sm:inline hover:text-ink transition-colors"
             @click="scrollToSection('writing')"
