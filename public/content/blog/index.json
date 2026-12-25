@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "slug": "hardware-secured-local-first-secrets-the-architecture-behind",
+      "title": "Hardware-Secured, Local-First Secrets: The Architecture Behind Vaultic",
+      "excerpt": "Cloud password managers are a zero‑trust anti‑pattern.",
+      "date": "2026-12-25",
+      "category": "AI/ML",
+      "tags": [
+        "security",
+        "rust",
+        "local-first",
+        "hardware",
+        "architecture"
+      ],
+      "readTime": "9 min read",
+      "featured": true
+    },
+    {
       "slug": "local-first-llm-memory-mcp",
       "title": "Local-First Memory for LLMs over MCP: What Building CoViber Taught Me About Agent Context",
       "excerpt": "Cloud memory tools upload your life to a vendor. Local-first memory for LLMs over MCP keeps it on your machine — a pluggable loader, a work graph, inference-free triage, and clean stdio tools. The playbook from building CoViber.",
