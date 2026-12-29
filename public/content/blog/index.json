@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "slug": "terminal-native-parametric-cad-how-caliper-keeps-real-geomet",
+      "title": "Terminal-Native Parametric CAD: How Caliper Keeps Real Geometry in Std-Only Rust",
+      "excerpt": "Zero‑dependency CAD in pure std‑only Rust eliminates supply‑chain risk and cuts build time.",
+      "date": "2026-12-29",
+      "category": "Rust",
+      "tags": [
+        "- Rust"
+      ],
+      "readTime": "7 min read",
+      "featured": true
+    },
+    {
       "slug": "hardware-secured-local-first-secrets-the-architecture-behind",
       "title": "Hardware-Secured, Local-First Secrets: The Architecture Behind Vaultic",
       "excerpt": "Cloud password managers are a zero‑trust anti‑pattern.",
